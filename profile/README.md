@@ -4,6 +4,8 @@
 
 **Open source that doesn't get shut down.**
 
+[Website](https://keptsh.vercel.app) · [Help](https://keptsh.vercel.app/help)
+
 AWS retires services. When it does, everything built on them has to move, usually on someone else's schedule. kept rebuilds those retired services as small, self-hostable, open-source programs: same jobs, similar APIs, running on your own machine, and nobody can switch them off.
 
 Each service is one small Go program with no cloud dependencies. It runs as a single binary or container, is configured with environment variables, and speaks JSON over HTTP.
